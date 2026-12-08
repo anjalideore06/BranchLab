@@ -1,0 +1,313 @@
+
+/* =====================================
+   BRANCHLAB - PROFESSIONAL DASHBOARD
+===================================== */
+
+/* 1. GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* 2. SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: #172554;
+    color: white;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    font-size: 27px;
+    color: #60a5fa;
+    margin-bottom: 42px;
+    letter-spacing: 0.5px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #2563eb;
+    color: white;
+}
+
+
+/* 3. MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 40px 45px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #172554;
+}
+
+header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* 4. WELCOME CARD */
+
+.welcome-card {
+    background: linear-gradient(120deg, #2563eb, #172554);
+    color: white;
+    padding: 32px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+}
+
+.welcome-card h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.welcome-card p {
+    color: #dbeafe;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* 5. LEARNING PROGRESS */
+
+.progress-section {
+    margin-bottom: 35px;
+}
+
+.progress-section h2,
+.topics h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+    color: #172554;
+}
+
+.progress-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.progress-card p {
+    font-size: 14px;
+    color: #475569;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    margin: 14px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#progressText {
+    font-weight: 600;
+    color: #2563eb;
+}
+
+#completeButton {
+    margin-top: 18px;
+    padding: 11px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#completeButton:hover {
+    background: #1d4ed8;
+}
+
+#completeButton:disabled {
+    background: #64748b;
+    cursor: not-allowed;
+}
+
+
+/* 6. TOPIC CARDS */
+
+.topics {
+    margin-bottom: 35px;
+}
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.topic-card {
+    background: white;
+    padding: 24px 20px;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #334155;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.topic-card:hover {
+    transform: translateY(-4px);
+    border-color: #93c5fd;
+    box-shadow: 0 7px 18px rgba(37, 99, 235, 0.10);
+}
+
+.topic-card.selected {
+    border: 2px solid #2563eb;
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+
+/* 7. TOPIC DETAILS */
+
+.topic-details {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 35px;
+    min-height: 110px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.topic-details h2 {
+    font-size: 19px;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.topic-details p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+
+/* 8. FOOTER */
+
+footer {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+
+/* 9. RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .main-content {
+        padding: 30px;
+    }
+
+    .topic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .main-content {
+        padding: 25px 20px;
+    }
+
+    .topic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+
+    .topic-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .welcome-card {
+        padding: 23px;
+    }
+}

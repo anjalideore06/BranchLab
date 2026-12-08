@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BranchLab | Git Workflow Simulator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2>BranchLab</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Git Learning</a>
+                <a href="#">Branches</a>
+                <a href="#">Commit History</a>
+                <a href="#">Merge Simulator</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header>
+                <h1>Welcome to BranchLab!</h1>
+                <p>Learn Git. Practice Git. Master Git.</p>
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-card">
+
+                <h2>Git & GitHub Fundamentals</h2>
+
+                <p>
+                    Explore Git commands, manage branches,
+                    track commits and understand merge workflows.
+                </p>
+
+            </section>
+
+
+            <!-- LEARNING PROGRESS -->
+            <section class="progress-section">
+
+                <h2>My Learning Progress</h2>
+
+                <div class="progress-card">
+
+                    <p>Git & GitHub Fundamentals</p>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                    <p id="progressText">0% Completed</p>
+
+                    <button id="completeButton">
+                        Mark Learning Complete
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- LEARNING TOPICS -->
+            <section class="topics">
+
+                <h2>What You Will Learn</h2>
+
+                <div class="topic-grid">
+
+                    <div class="topic-card" data-topic="Git Initialization">
+                        Git Initialization
+                    </div>
+
+                    <div class="topic-card" data-topic="Git Add & Commit">
+                        Git Add & Commit
+                    </div>
+
+                    <div class="topic-card" data-topic="Branch Management">
+                        Branch Management
+                    </div>
+
+                    <div class="topic-card" data-topic="Branch Merging">
+                        Branch Merging
+                    </div>
+
+                    <div class="topic-card" data-topic="Conflict Resolution">
+                        Conflict Resolution
+                    </div>
+
+                    <div class="topic-card" data-topic="GitHub Push & Pull">
+                        GitHub Push & Pull
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TOPIC DETAILS -->
+            <section class="topic-details" id="topicDetails">
+
+                <h2>Select a topic to learn</h2>
+
+                <p>
+                    Click any topic card to see its details.
+                </p>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer>
+                <p>BranchLab | Day 1 - Git Fundamentals</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
