@@ -4,62 +4,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>BranchLab | Git Workflow Simulator</title>
-
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
     <div class="container">
 
         <!-- SIDEBAR -->
         <aside class="sidebar">
-
             <h2>BranchLab</h2>
-
             <nav>
                 <a href="#" class="active">Dashboard</a>
-                <a href="#">Git Learning</a>
-                <a href="#">Branches</a>
-                <a href="#">Commit History</a>
-                <a href="#">Merge Simulator</a>
+                <a href="#topics">Git Learning</a>
+                <a href="#topics">Branches</a>
+                <a href="#conflictSimulator">Merge Simulator</a>
             </nav>
-
         </aside>
-
 
         <!-- MAIN CONTENT -->
         <main class="main-content">
 
-            <!-- HEADER -->
             <header>
                 <h1>Welcome to BranchLab!</h1>
                 <p>Learn Git. Practice Git. Master Git.</p>
             </header>
 
-
             <!-- WELCOME SECTION -->
             <section class="welcome-card">
-
                 <h2>Git & GitHub Fundamentals</h2>
-
                 <p>
                     Explore Git commands, manage branches,
                     track commits and understand merge workflows.
                 </p>
-
             </section>
-
 
             <!-- LEARNING PROGRESS -->
             <section class="progress-section">
-
                 <h2>My Learning Progress</h2>
 
                 <div class="progress-card">
-
                     <p>Git & GitHub Fundamentals</p>
 
                     <div class="progress-bar">
@@ -71,19 +55,14 @@
                     <button id="completeButton">
                         Mark Learning Complete
                     </button>
-
                 </div>
-
             </section>
 
-
             <!-- LEARNING TOPICS -->
-            <section class="topics">
-
+            <section class="topics" id="topics">
                 <h2>What You Will Learn</h2>
 
                 <div class="topic-grid">
-
                     <div class="topic-card" data-topic="Git Initialization">
                         Git Initialization
                     </div>
@@ -107,36 +86,124 @@
                     <div class="topic-card" data-topic="GitHub Push & Pull">
                         GitHub Push & Pull
                     </div>
-
                 </div>
-
             </section>
-
 
             <!-- TOPIC DETAILS -->
             <section class="topic-details" id="topicDetails">
-
                 <h2>Select a topic to learn</h2>
+                <p>Click any topic card to see its details.</p>
+            </section>
 
-                <p>
-                    Click any topic card to see its details.
+            <!-- NEW MERGE CONFLICT SIMULATOR -->
+            <section class="simulator-section" id="conflictSimulator">
+
+                <div class="simulator-heading">
+                    <span class="section-tag">NEW PRACTICAL</span>
+                    <h2>Git Merge Conflict Simulator</h2>
+                    <p>
+                        Understand how merge conflicts happen
+                        and practice resolving them.
+                    </p>
+                </div>
+
+                <!-- BRANCH CODE -->
+                <div class="branch-grid">
+
+                    <div class="code-card main-branch">
+                        <div class="code-card-header">
+                            <span>Main Branch</span>
+                            <span class="branch-label">main</span>
+                        </div>
+
+                        <pre><code>&lt;h1&gt;Welcome to Main&lt;/h1&gt;</code></pre>
+                    </div>
+
+                    <div class="code-card feature-branch">
+                        <div class="code-card-header">
+                            <span>Feature Branch</span>
+                            <span class="branch-label">feature</span>
+                        </div>
+
+                        <pre><code>&lt;h1&gt;Welcome to Feature&lt;/h1&gt;</code></pre>
+                    </div>
+
+                </div>
+
+                <!-- CONFLICT EXPLANATION -->
+                <div class="conflict-message">
+                    <h3>Merge Conflict Detected!</h3>
+                    <p>
+                        Both branches modified the same line.
+                        Git cannot automatically decide which change to keep.
+                    </p>
+                </div>
+
+                <!-- CONFLICT MARKERS -->
+                <div class="conflict-code-card">
+                    <h3>Git Conflict Markers</h3>
+
+                    <pre id="conflictCode"><code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
+&lt;h1&gt;Welcome to Main&lt;/h1&gt;
+=======
+&lt;h1&gt;Welcome to Feature&lt;/h1&gt;
+&gt;&gt;&gt;&gt;&gt;&gt;&gt; feature</code></pre>
+                </div>
+
+                <!-- RESOLUTION OPTIONS -->
+                <div class="resolution-card">
+                    <h3>Resolve the Conflict</h3>
+                    <p>Choose how you want to resolve this conflict:</p>
+
+                    <div class="resolution-buttons">
+                        <button class="resolve-btn main-btn"
+                                data-choice="main">
+                            Accept Main
+                        </button>
+
+                        <button class="resolve-btn feature-btn"
+                                data-choice="feature">
+                            Accept Feature
+                        </button>
+
+                        <button class="resolve-btn both-btn"
+                                data-choice="both">
+                            Keep Both
+                        </button>
+                    </div>
+
+                    <div class="resolution-result" id="resolutionResult"
+                         aria-live="polite">
+                        <h3>Waiting for Resolution</h3>
+                        <p>Select an option above to resolve the conflict.</p>
+                    </div>
+
+                    <div class="final-code-card">
+                        <h3>Final Merged Code</h3>
+                        <pre id="finalCode"><code>Your resolved code will appear here.</code></pre>
+                    </div>
+
+                    <button id="resetSimulator" class="reset-btn">
+                        Reset Simulator
+                    </button>
+                </div>
+
+                <p class="simulator-note">
+                    Note: This is an educational simulation of Git merge
+                    conflict resolution. It does not modify your actual
+                    Git repository.
                 </p>
 
             </section>
 
-
             <!-- FOOTER -->
             <footer>
-                <p>BranchLab | Day 1 - Git Fundamentals</p>
+                <p>BranchLab | Git Learning & Practical Simulator</p>
             </footer>
 
         </main>
-
     </div>
 
-
-    <!-- JAVASCRIPT -->
     <script src="js/app.js"></script>
-
 </body>
 </html>

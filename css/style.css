@@ -11,6 +11,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     background: #f1f5f9;
@@ -22,7 +26,6 @@ body {
     display: flex;
     min-height: 100vh;
 }
-
 
 /* 2. SIDEBAR */
 
@@ -62,7 +65,6 @@ body {
     color: white;
 }
 
-
 /* 3. MAIN CONTENT */
 
 .main-content {
@@ -87,7 +89,6 @@ header p {
     font-size: 16px;
 }
 
-
 /* 4. WELCOME CARD */
 
 .welcome-card {
@@ -109,7 +110,6 @@ header p {
     font-size: 15px;
     line-height: 1.8;
 }
-
 
 /* 5. LEARNING PROGRESS */
 
@@ -169,7 +169,6 @@ header p {
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: background 0.3s ease;
 }
 
 #completeButton:hover {
@@ -180,7 +179,6 @@ header p {
     background: #64748b;
     cursor: not-allowed;
 }
-
 
 /* 6. TOPIC CARDS */
 
@@ -222,7 +220,6 @@ header p {
     color: #1d4ed8;
 }
 
-
 /* 7. TOPIC DETAILS */
 
 .topic-details {
@@ -247,8 +244,229 @@ header p {
     line-height: 1.8;
 }
 
+/* 8. MERGE CONFLICT SIMULATOR */
 
-/* 8. FOOTER */
+.simulator-section {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 35px;
+    box-shadow: 0 3px 15px rgba(15, 23, 42, 0.05);
+    scroll-margin-top: 25px;
+}
+
+.simulator-heading {
+    margin-bottom: 25px;
+}
+
+.section-tag {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    letter-spacing: 0.6px;
+}
+
+.simulator-heading h2 {
+    color: #172554;
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.simulator-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.branch-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.code-card,
+.conflict-code-card,
+.final-code-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.code-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    padding: 13px 16px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #334155;
+}
+
+.branch-label {
+    font-size: 12px;
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 4px 9px;
+    border-radius: 15px;
+}
+
+.code-card pre,
+.conflict-code-card pre,
+.final-code-card pre {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 20px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.9;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 90px;
+}
+
+.conflict-message {
+    padding: 17px 20px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 4px solid #f97316;
+    border-radius: 8px;
+    margin-bottom: 22px;
+}
+
+.conflict-message h3 {
+    color: #c2410c;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.conflict-message p {
+    color: #9a3412;
+    font-size: 13px;
+}
+
+.conflict-code-card {
+    margin-bottom: 25px;
+}
+
+.conflict-code-card h3,
+.final-code-card h3 {
+    padding: 13px 16px;
+    background: #f8fafc;
+    color: #172554;
+    font-size: 15px;
+}
+
+.resolution-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 22px;
+    background: #fbfdff;
+}
+
+.resolution-card > h3 {
+    color: #172554;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.resolution-card > p {
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.resolution-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.resolve-btn,
+.reset-btn {
+    border: none;
+    padding: 11px 17px;
+    border-radius: 7px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.resolve-btn:hover,
+.reset-btn:hover {
+    transform: translateY(-2px);
+}
+
+.main-btn {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.feature-btn {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.both-btn {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.resolution-result {
+    background: #f1f5f9;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.resolution-result h3 {
+    font-size: 15px;
+    color: #334155;
+    margin-bottom: 5px;
+}
+
+.resolution-result p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.resolution-result.success {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+}
+
+.resolution-result.success h3 {
+    color: #166534;
+}
+
+.final-code-card {
+    margin-bottom: 18px;
+}
+
+.reset-btn {
+    background: #172554;
+    color: white;
+}
+
+.reset-btn:hover {
+    background: #1e40af;
+}
+
+.simulator-note {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* 9. FOOTER */
 
 footer {
     border-top: 1px solid #e2e8f0;
@@ -258,11 +476,9 @@ footer {
     font-size: 13px;
 }
 
-
-/* 9. RESPONSIVE DESIGN */
+/* 10. RESPONSIVE DESIGN */
 
 @media (max-width: 1000px) {
-
     .main-content {
         padding: 30px;
     }
@@ -273,7 +489,6 @@ footer {
 }
 
 @media (max-width: 768px) {
-
     .container {
         flex-direction: column;
     }
@@ -292,13 +507,16 @@ footer {
         padding: 25px 20px;
     }
 
-    .topic-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .branch-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .simulator-section {
+        padding: 20px;
     }
 }
 
 @media (max-width: 480px) {
-
     .topic-grid {
         grid-template-columns: 1fr;
     }
@@ -309,5 +527,13 @@ footer {
 
     .welcome-card {
         padding: 23px;
+    }
+
+    .resolution-buttons {
+        flex-direction: column;
+    }
+
+    .resolve-btn {
+        width: 100%;
     }
 }
